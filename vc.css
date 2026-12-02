@@ -1,0 +1,69 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+    background-color: #e2e8f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.struk-container {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 380px;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    border-top: 6px solid #2563eb;
+}
+
+.struk-header {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.struk-header h2 {
+    color: #1e293b;
+    letter-spacing: 1px;
+}
+
+.struk-header p {
+    font-size: 0.85rem;
+    color: #64748b;
+}
+
+hr {
+    border: none;
+    border-top: 1px dashed #94a3b8;
+    margin: 12px 0;
+}
+
+.struk-body p {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    margin-bottom: 6px;
+    color: #334155;
+}
+
+.struk-body .total,
+.struk-body .kembalian {
+    font-size: 1.05rem;
+    color: #0f172a;
+    margin-top: 8px;
+}
+
+.struk-footer {
+    text-align: center;
+    font-size: 0.8rem;
+    color: #64748b;
+    margin-top: 15px;
+}
+
